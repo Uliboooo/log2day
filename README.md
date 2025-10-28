@@ -4,10 +4,10 @@
 
 It reads your Zsh history, processes it, and analyze it to Apple intelligence to generate a summary of your tasks for the day.
 
-## require
+## Requires
 
 * readable ~/.zsh_history file
-* turn on zsh history features
+* turn on zsh history features (setopt EXTENDED_HISTORY)
 * tunnable Apple Intelligence
 
 ## How to Use
