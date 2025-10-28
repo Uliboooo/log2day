@@ -4,6 +4,12 @@
 
 It reads your Zsh history, processes it, and analyze it to Apple intelligence to generate a summary of your tasks for the day.
 
+## require
+
+* readable ~/.zsh_history file
+* turn on zsh history features
+* tunnable Apple Intelligence
+
 ## How to Use
 
 1.  **Place the `call_ai` executable in the same directory as `log2day`.**
